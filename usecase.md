@@ -1,1 +1,3 @@
-![usecasediagramı](https://user-images.githubusercontent.com/104012238/232345126-64f5f3e5-474e-493b-b4a6-6d50e7fca73c.png)
+
+![usecase2](https://user-images.githubusercontent.com/104012238/232345330-665f14ef-52ee-47fe-9710-0737f67bbe51.png)
+
